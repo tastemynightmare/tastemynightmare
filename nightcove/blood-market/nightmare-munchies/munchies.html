@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#120711">
+    <meta name="theme-color" content="#101f1d">
     <title>Nightmare Munchies | Blood Market | Taste My Nightmare</title>
     <link rel="stylesheet" href="../css/base.css">
     <link rel="stylesheet" href="../css/munchies.css">
@@ -28,7 +28,9 @@
       </nav>
     </header>
 
-    <main>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <main id="main" tabindex="-1">
       <section class="page-hero munchies-hero">
         <div class="hero-inner">
           <p class="eyebrow">BLOOD MARKET // VENDOR 01</p>
@@ -45,7 +47,7 @@
           <p class="hero-tagline">EAT SOMETHING STRANGE ♡</p>
 
           <p class="hero-copy">
-            Stuffed cheesecake cookies, Holiday event treats, limited drops, and
+            Christmas cookies, cocoa bombs, limited drops, and
             sugar-coated nightmares from the 'Rose & Cleaver,' 
             the Night Coves' official kitchen.
           </p>
@@ -71,49 +73,91 @@
         <div class="card-grid cookie-grid">
           <article class="card cookie-card cookie-blossom">
             <span class="cookie-icon">♥</span>
-            <p class="shop-tag">COOKIE 01 // S'MORES</p>
+            <p class="shop-tag">COOKIE 01 // OATMEAL CREME PIE</p>
 
-            <h3>MELTED SNOWMAN</h3>
+            <h3>TEDDY SCARES</h3>
 
             <p>
-              Soft chocolate chip cookie with marshmallow
+              Soft cinnamon oatmeal cookie with a gooey caramel mix-in.
+              White chocolate topping with a teddy bear face design.
             </p>
 
-            <span class="flavor-chip">MARSHMALLOW + CHOCOLATE</span>
+            <span class="flavor-chip">OATMEAL + CREME</span>
 
             <a
-              class="btn btn-ghost add-to-cart"
+              class="btn btn-ghost"
               href="#order"
-              data-product-id="blood-velvet">
-              CLAIM THIS COCOA BOMB
+              data-product-id="teddy-scares">
+              VIEW PACK OPTIONS
             </a>
           </article>
 
           <article class="card cookie-card cookie-buttercup">
             <span class="cookie-icon">✦</span>
-            <p class="shop-tag">COOKIE 02 // BUTTERCUP</p>
+            <p class="shop-tag">COOKIE 02 // MINT</p>
 
-            <h3>BIRTHDAY MASSACRE</h3>
+            <h3>GRINCH MINT</h3>
 
             <p>
-              Birthday cake cookie stuffed with circus animal cheesecake.
-              Loud, chaotic, colorful and absolutely not subtle.
-              Inspired by Buttercup!
+              Soft Grinchy green sugar cookie with a cooling peppermint mix-in. 
+              Chocolate bottom layer and a Grinch heart sprinkle to top it off.
             </p>
 
-            <span class="flavor-chip">BIRTHDAY CAKE + CIRCUS COOKIE</span>
+            <span class="flavor-chip">MINT + CHOCOLATE</span>
 
             <a
-              class="btn btn-ghost add-to-cart"
+              class="btn btn-ghost"
               href="#order"
-              data-product-id="birthday-massacre">
-              CLAIM THIS COOKIE
+              data-product-id="grinch-mint">
+              VIEW PACK OPTIONS
             </a>
           </article>
 
           <article class="card cookie-card cookie-bubbles">
             <span class="cookie-icon">★</span>
-            <p class="shop-tag">COOKIE 03 // S'MORES</p>
+            <p class="shop-tag">COOKIE 03 // SUGAR COOKIE</p>
+
+            <h3>JACK'S SNOW</h3>
+
+            <p>
+              Soft winter blue sugar cookie with a gooey marshmallow center, 
+              topped with a wonderful cheesecake icing, and snowflake sprinkles. 
+            </p>
+
+            <span class="flavor-chip">CHEESECAKE + MARSHMALLOW</span>
+
+            <a
+              class="btn btn-ghost"
+              href="#order"
+              data-product-id="jacks-snow">
+              VIEW PACK OPTIONS
+            </a>
+          </article>
+
+          <article class="card cookie-card cookie-morbucks">
+            <span class="cookie-icon">♛</span>
+            <p class="shop-tag">COOKIE 04 // KRUNCH</p>
+
+            <h3>KRAMPUS KRUNCH</h3>
+
+            <p>
+              Soft sugar cookie with M&M, pretzel, and caramel 
+              mix-ins. Cute Krampus mouth design and 2 eye candies. 
+            </p>
+
+            <span class="flavor-chip">M&M's + PRETZEL</span>
+
+            <a
+              class="btn btn-ghost"
+              href="#order"
+              data-product-id="krampus-krunch">
+              VIEW PACK OPTIONS
+            </a>
+          </article>
+
+          <article class="card cookie-card cookie-bubbles">
+            <span class="cookie-icon">★</span>
+            <p class="shop-tag">COOKIE 05 // S'MORES</p>
 
             <h3>MELTED SNOWMAN</h3>
 
@@ -125,31 +169,179 @@
             <span class="flavor-chip">MARSHMALLOW + CHOCOLATE</span>
 
             <a
-              class="btn btn-ghost add-to-cart"
+              class="btn btn-ghost"
               href="#order"
-              data-product-id="monsters-delight">
-              CLAIM THIS COCOA BOMB
+              data-product-id="melted-snowman">
+              VIEW PACK OPTIONS
+            </a>
+          </article>
+
+          <article class="card cookie-card cookie-bubbles">
+            <span class="cookie-icon">★</span>
+            <p class="shop-tag">COOKIE 06 // PB CHOCOLATE</p>
+
+            <h3>REST IN REESE'S</h3>
+
+            <p>
+              Soft peanut butter cookie with reese's candy
+              mix-in. Peanut Butter & Chocolate drizzle with a Reese's 
+              candy garnish.
+            </p>
+
+            <span class="flavor-chip">PEANUT BUTTER + REESE'S</span>
+
+            <a
+              class="btn btn-ghost"
+              href="#order"
+              data-product-id="rest-in-reeses">
+              VIEW PACK OPTIONS
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="cocoa-bombs">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">CURRENT MENU SYSTEM</p>
+            <h2>NAUGHTY LIST COCOA BOMBS</h2>
+          </div>
+
+          <span class="section-code">6 FLAVORS // LIMITED DROP</span>
+        </div>
+
+        <div class="card-grid cookie-grid">
+          <article class="card cookie-card cookie-blossom">
+            <span class="cookie-icon">♥</span>
+            <p class="shop-tag">COCOA BOMB 01 // APPLE PIE</p>
+
+            <h3>BAD APPLE</h3>
+
+            <p>
+              White chocolate shell cocoa bomb with caramel, apple pie spice, 
+              graham cracker, and freeze dried apple mix-in. White chocolate 
+              cocoa powder filling with a caramel drizzle, and freeze dried 
+              apple garnish.
+            </p>
+
+            <span class="flavor-chip">Caramel + Freeze Dried Apple</span>
+
+            <a
+              class="btn btn-ghost"
+              href="#order"
+              data-product-id="bad-apple">
+              VIEW PACK OPTIONS
+            </a>
+          </article>
+
+          <article class="card cookie-card cookie-buttercup">
+            <span class="cookie-icon">✦</span>
+            <p class="shop-tag">COCOA BOMB 02 // MINT</p>
+
+            <h3>MINT TO MISBEHAVE</h3>
+
+            <p>
+              White chocolate shell cocoa bomb with a cooling peppermint mix-in. 
+              White chocolate cocoa powder filling with a Grinch heart sprinkle, and 
+              peppermint candy garnish.
+            </p>
+
+            <span class="flavor-chip">MINT + CHOCOLATE</span>
+
+            <a
+              class="btn btn-ghost"
+              href="#order"
+              data-product-id="mint-to-misbehave">
+              VIEW PACK OPTIONS
+            </a>
+          </article>
+
+          <article class="card cookie-card cookie-bubbles">
+            <span class="cookie-icon">★</span>
+            <p class="shop-tag">COCOA BOMB 03 // OREO</p>
+
+            <h3>COOKIES AFTER MIDNIGHT</h3>
+
+            <p>
+              Chocolate shell cocoa bomb with a gooey marshmallow mix-in, chocolate 
+              sauce, and crushed Oreo cookie. Chocolate cocoa powder filling with 
+              a chocolate drizzle, and Oreo cookie garnish.
+            </p>
+
+            <span class="flavor-chip">OREO + MARSHMALLOW</span>
+
+            <a
+              class="btn btn-ghost"
+              href="#order"
+              data-product-id="cookies-after-midnight">
+              VIEW PACK OPTIONS
             </a>
           </article>
 
           <article class="card cookie-card cookie-morbucks">
             <span class="cookie-icon">♛</span>
-            <p class="shop-tag">COOKIE 04 // PRINCESS MORBUCKS</p>
+            <p class="shop-tag">COCOA BOMB 04 // S'MORES</p>
 
-            <h3>KRAMPUS KRUNCH</h3>
+            <h3>CAMPFIRE MENACE</h3>
 
             <p>
-              Soft sugar cookie with M&M, pretzel, and caramel 
-              mix-ins. Cute Krampus mouth and 2 eye candies. 
+              Chocolate shell cocoa bomb with graham cracker crumble, chocolate cocoa 
+              powder filling, and a gooey marshmallow mix-in. Chocolate topping with a 
+              toasted marshmallow garnish.
             </p>
 
-            <span class="flavor-chip">M&M's + PRETZEL</span>
+            <span class="flavor-chip">CHOCOLATE + MARSHMALLOW</span>
 
             <a
-              class="btn btn-ghost add-to-cart"
+              class="btn btn-ghost"
               href="#order"
-              data-product-id="forbidden-nana">
-              CLAIM THIS COOKIE
+              data-product-id="campfire-menace">
+              VIEW PACK OPTIONS
+            </a>
+          </article>
+
+          <article class="card cookie-card cookie-bubbles">
+            <span class="cookie-icon">★</span>
+            <p class="shop-tag">COCOA BOMB 05 // BDAY CAKE</p>
+
+            <h3>BIRTHDAY MASSACRE</h3>
+
+            <p>
+              White chocolate shell cocoa bomb with a gooey marshmallow mix-in, 
+              birthday cake sprinkles, and a birthday cake flavoring. White chocolate 
+              cocoa powder filling with a white chocolate drizzle, and birthday cake 
+              sprinkle garnish.
+            </p>
+
+            <span class="flavor-chip">MARSHMALLOW + BDAY CAKE</span>
+
+            <a
+              class="btn btn-ghost"
+              href="#order"
+              data-product-id="birthday-massacre-bomb">
+              VIEW PACK OPTIONS
+            </a>
+          </article>
+
+          <article class="card cookie-card cookie-bubbles">
+            <span class="cookie-icon">★</span>
+            <p class="shop-tag">COCOA BOMB 06 // SALTED CARAMEL</p>
+
+            <h3>SALTY LITTLE THING</h3>
+
+            <p>
+              Chocolate shell cocoa bomb with a gooey salted caramel mix-in,
+              marshmallows, and a salted caramel drizzle. Caramel cocoa powder 
+              filling with a Chocolate drizzle.
+            </p>
+
+            <span class="flavor-chip">SALTED CARAMEL + CHOCOLATE</span>
+
+            <a
+              class="btn btn-ghost"
+              href="#order"
+              data-product-id="salty-little-thing">
+              VIEW PACK OPTIONS
             </a>
           </article>
         </div>
@@ -198,17 +390,17 @@
             <p class="eyebrow">ORDER WINDOW</p>
             <h2>FEED THE NIGHTMARE. ♡</h2>
             <p>
-              Claim your cookies above, review your order here,
-              then check out securely with Square.
+              Cookies and cocoa bombs are available in 4-packs and 6-packs.
+              Pack ordering is being updated for this holiday menu.
             </p>
           </div>
 
           <div class="actions">
             <a
-              id="openCartButton"
+              id="viewMenuButton"
               class="btn btn-primary munchies-cta"
-              href="#squareCart">
-              ORDER / VIEW MENU ›
+              href="#offerings">
+              VIEW HOLIDAY MENU ›
             </a>
           </div>
 
@@ -280,6 +472,6 @@
     </audio>
 
     <script src="../js/site.js"></script>
-    <script src="../js/munchies.js"></script>
+
   </body>
 </html>
