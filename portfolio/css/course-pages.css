@@ -1,12 +1,10 @@
-/* ========================================
-   Portfolio project hub
-======================================== */
+/* Project hub */
 
 .course-hub {
   padding: 80px 6vw;
   border-block: 1px solid #81243d;
   background: #13080c;
-  color: white;
+  color: #fff;
 }
 
 .course-hub-heading {
@@ -36,74 +34,111 @@
   line-height: 1.6;
 }
 
-/* Project cards */
-
 .course-card-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
   gap: 16px;
 }
 
 .course-card {
+  --card-surface: #261019;
+  --card-ink: #fefcfd;
+  --card-accent: #ff9bb2;
+  --card-line: #845162;
+
   display: flex;
   flex-direction: column;
   min-width: 0;
   min-height: 300px;
   padding: 24px;
-  border: 1px solid #693746;
-  background: #261019;
+  border: 1px solid var(--card-line);
+  background: var(--card-surface);
+  color: var(--card-ink);
+  overflow-wrap: anywhere;
 }
 
-.course-card > span {
-  color: #ffffff;
-  font: 800 0.7rem "Courier New", monospace;
+.course-card > span,
+.course-card .course-card-status {
+  color: var(--card-accent);
+  font: 800 0.8rem/1.5 "Courier New", monospace;
 }
 
 .course-card h3 {
   margin: 30px 0 10px;
+  color: var(--card-ink);
   font-size: clamp(1.5rem, 2.5vw, 2.5rem);
   line-height: 1;
 }
 
 .course-card p {
-  color: #fefcfd;
+  color: var(--card-ink);
   line-height: 1.5;
 }
 
+.course-card .course-card-status {
+  margin: 0;
+}
+
 .course-card a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
   margin-top: auto;
-  padding-top: 15px;
-  border-top: 1px solid #845162;
-  color: #fff;
-  font: 800 0.8rem "Courier New", monospace;
-  text-decoration: none;
+  padding-block: 8px;
+  border-top: 1px solid var(--card-line);
+  color: var(--card-accent);
+  font: 800 0.85rem/1.4 "Courier New", monospace;
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 .course-card a:hover {
-  color: #FFF9BB;
+  color: var(--card-ink);
 }
 
+.course-card a:focus-visible {
+  outline: 3px solid var(--card-accent);
+  outline-offset: 4px;
+}
+
+/* Set the palette on the project modifier when adding a new card. */
+
 .crepe-card {
-  background: linear-gradient(140deg, #C9AEFF, #FF9AAE);
+  --card-surface: #f3eaff;
+  --card-ink: #362347;
+  --card-accent: #58318a;
+  --card-line: #996bc6;
 }
 
 .lash-card {
-  background: linear-gradient(140deg, #ffc5df, #e00080);
+  --card-surface: #351023;
+  --card-ink: #ffe8f3;
+  --card-accent: #ffaad3;
+  --card-line: #bb5986;
 }
 
 .tattoo-card {
-  border-color: #69b7ff;
-  background: linear-gradient(140deg,  #b6ed63, #69b7ff);
+  --card-surface: #142830;
+  --card-ink: #dcefff;
+  --card-accent: #b6ed63;
+  --card-line: #69b7ff;
 }
 
 .farm-card {
-  border-color: #aa7556;
-  background: linear-gradient(140deg, #e4a67e, #a6532d);
+  --card-surface: #f5e6d6;
+  --card-ink: #412719;
+  --card-accent: #783a22;
+  --card-line: #a6532d;
 }
 
-/* ========================================
-   Shared page layout
-======================================== */
+.ethics-card {
+  --card-surface: #211731;
+  --card-ink: #f3eaff;
+  --card-accent: #d9bcff;
+  --card-line: #a580cf;
+}
+
+/* Shared course pages */
 
 .course-page {
   min-height: 100vh;
@@ -118,7 +153,7 @@
   box-sizing: border-box;
 }
 
-.course-page a {
+.course-page :where(a) {
   color: inherit;
 }
 
@@ -136,10 +171,6 @@
 .course-nav-inner > * {
   min-width: 0;
 }
-
-/* ========================================
-   Navigation
-======================================== */
 
 .course-nav {
   width: 100%;
@@ -189,10 +220,6 @@
   text-decoration: underline;
   text-underline-offset: 5px;
 }
-
-/* ========================================
-   Main content
-======================================== */
 
 .course-main {
   padding-block: clamp(55px, 8vw, 110px);
@@ -256,24 +283,20 @@
   display: inline-block;
   margin-top: 15px;
   padding: 13px 20px;
-  background: #e6345b;
+  background: #ae2549;
   color: #fff;
-  font: 800 0.8rem "Courier New", monospace;
+  font: 800 0.8rem/1.5 "Courier New", monospace;
   text-decoration: none;
 }
 
 .course-action:hover {
-  background: #ff597b;
+  background: #c02b51;
 }
 
 .course-contact-address {
   font-size: clamp(1.15rem, 3vw, 2rem);
   overflow-wrap: anywhere;
 }
-
-/* ========================================
-   Footer
-======================================== */
 
 .course-footer {
   padding: 28px 0;
@@ -287,10 +310,6 @@
   justify-content: space-between;
   gap: 20px;
 }
-
-/* ========================================
-   Skip link
-======================================== */
 
 .course-skip-link {
   position: absolute;
@@ -307,9 +326,95 @@
   transform: translateY(0);
 }
 
-/* ========================================
-   Existing portfolio header
-======================================== */
+/* Supporting project pages and demo navigation */
+
+.course-main.supporting-project h1,
+.course-main .supporting-project h1 {
+  font-size: clamp(2.5rem, 7vw, 5.8rem);
+}
+
+.supporting-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-bottom: 36px;
+}
+
+.supporting-actions .course-action {
+  margin-top: 0;
+}
+
+.supporting-back {
+  padding-block: 12px;
+  text-underline-offset: 4px;
+}
+
+.supporting-figure {
+  margin: 0 0 32px;
+  min-width: 0;
+}
+
+.supporting-figure > a {
+  display: block;
+}
+
+.supporting-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.supporting-figure figcaption {
+  padding-block: 12px;
+  color: #d1bfc5;
+  font-size: 0.85rem;
+}
+
+.supporting-story,
+.supporting-deliverable {
+  padding-block: 24px;
+  margin-bottom: 32px;
+  border-block: 1px solid #633746;
+}
+
+.supporting-story p,
+.supporting-deliverable p {
+  max-width: 75ch;
+  color: #d1bfc5;
+}
+
+.supporting-screen-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+.portfolio-demo-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding: 10px 18px;
+  background: #13080c;
+  color: #fff;
+  font: 700 12px/1.5 Arial, Helvetica, sans-serif;
+  border-bottom: 1px solid #81243d;
+}
+
+.portfolio-demo-bar a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding-block: 8px;
+}
+
+.portfolio-demo-bar a:focus-visible {
+  outline: 3px solid #ff6988;
+  outline-offset: 3px;
+}
 
 .tmn-portfolio .header-nav {
   display: flex;
@@ -320,16 +425,6 @@
 
 .tmn-portfolio .header-nav > a {
   white-space: nowrap;
-}
-
-/* ========================================
-   Responsive layouts
-======================================== */
-
-@media (max-width: 1100px) {
-  .course-card-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 
 @media (max-width: 900px) {
@@ -349,22 +444,21 @@
 }
 
 @media (max-width: 700px) {
-  .course-card-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   .course-nav-inner {
     flex-direction: column;
     align-items: flex-start;
     padding-block: 20px;
   }
 
-  .course-main h1 {
+  .course-main h1,
+  .course-main.supporting-project h1,
+  .course-main .supporting-project h1 {
     font-size: clamp(2.1rem, 10vw, 4rem);
   }
 
-  .course-layout {
-    grid-template-columns: 1fr;
+  .course-layout,
+  .supporting-screen-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .course-footer .course-shell {

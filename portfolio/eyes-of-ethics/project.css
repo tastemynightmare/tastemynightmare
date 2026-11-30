@@ -1,0 +1,67 @@
+.ethics-process {
+  padding-inline-start: 1.5rem;
+}
+
+.ethics-process li + li {
+  margin-top: 1.5rem;
+}
+
+.ethics-process h3,
+.ethics-process p {
+  margin-block: 0 0.5rem;
+}
+
+.ethics-screen-grid figure {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.ethics-wireframe {
+  display: grid;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 30rem;
+  margin-inline: auto;
+  padding: 0.75rem;
+  border: 1px solid #a580cf;
+  border-radius: 0.65rem;
+  background: #211731;
+  color: #f3eaff;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.ethics-wireframe-phone {
+  max-width: 12rem;
+}
+
+.ethics-wireframe-nav,
+.ethics-wireframe-gallery span {
+  padding: 0.5rem;
+  background: #39294e;
+}
+
+.ethics-wireframe-hero {
+  display: grid;
+  min-height: 6rem;
+  place-items: center;
+  padding: 0.5rem;
+  background: #51396f;
+}
+
+.ethics-wireframe-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.ethics-wireframe-phone .ethics-wireframe-gallery {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (max-width: 360px) {
+  .ethics-wireframe-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
